@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Packaging Corporation of America (PCA) is the third largest producer of containerboard and corrugated packaging products in the United States, supplying packaging to food, beverage, and industrial customers. No public APIs have been documented at this time.
+Packaging Corporation of America (PCA) is a leading provider of corrugated packaging solutions in the United States, serving food, beverage, industrial and e‑commerce customers. The company offers a broad portfolio of services including packaging design, testing, optimization, project management, and standards & certifications. PCA emphasizes sustainable growth, responsible environmental practices, and long‑term relationships with its clients. The corporate site provides extensive information on senior management, community outreach, investor relations, and corporate governance, but no public APIs are currently documented.
 
 **Areas:** Containerboard · Corrugated Packaging · Fortune 500 · Manufacturing · Packaging
 
@@ -88,10 +88,12 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.packagingcorp.com)
 - [Blog](https://www.packagingcorp.com/feed/)
+- [Terms of service](https://www.packagingcorp.com/terms-of-use/)
+- [Privacy policy](https://www.packagingcorp.com/privacy-policy/)
 
 ## API Evangelist rating
 
-**Kin Score 3.9** — minimal · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 3.0** — minimal · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
@@ -125,8 +127,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 5.9** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 0.0** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/packaging-corp-of-america/](https://apis.io/providers/packaging-corp-of-america/).
 
